@@ -1,0 +1,18 @@
+services:
+  postgres_pttn:
+    image: debezium/postgres:13
+    container_name: postgres_pttn
+    restart: unless-stopped
+    ports:
+      - "5435:5432"
+    environment:
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: admin
+      POSTGRES_DB: pttn
+    # REMOVED: command: postgres -c wal_level=logical
+    volumes:
+      - postgres_pttn_data:/var/lib/postgresql/data
+      - ./init-scripts:/docker-entrypoint-initdb.d
+
+volumes:
+    postgres_pttn_data:

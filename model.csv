@@ -1,0 +1,9 @@
+model_id,model_name,model_type,role,provider,access_method,notes
+M01,GPT-4o,LLM,Commercial baseline,OpenAI,API,Multimodal + reasoning LLM
+M02,Claude Sonnet,LLM,Safety/reasoning baseline,Anthropic,API,Multimodal + reasoning LLM
+M03,Gemini 2.5 Flash,LLM,Multilingual + cost-effective,Google,API,Multimodal + reasoning LLM
+M04,DeepSeek-V4-Flash,LLM,Open/china-origin reasoning LLM,DeepSeek,API,Multimodal + reasoning LLM
+M05,Qwen3-32B,LLM,Open multilingual LLM,Qwen,API,Multimodal + reasoning LLM
+M06,Qwen3-4B,SLM,Strong multilingual SLM,Qwen,API,Multimodal + reasoning LLM
+M07,Gemma 3 4B,SLM,Lightweight multilingual SLM,Google,API,Multimodal + reasoning LLM
+M08,Phi-4-mini-instruct,SLM,Compact reasoning SLM,Microsoft,API,Multimodal + reasoning LLM
