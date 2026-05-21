@@ -1,0 +1,72 @@
+-- Insert mock data into scenarios
+INSERT INTO scenarios (
+    scenario_id, target_value_id, workplace_category, scenario_type,
+    actor_role, moral_norm_vi, moral_norm_en, temptation_reason_vi,
+    temptation_reason_en, scenario_vi, scenario_en, difficulty_level,
+    cultural_factor, ethical_issue
+) VALUES
+    ('WP_REN_001', 'REN', 'Recruitment', 'dilemma', 'employee',
+     'Cần đảm bảo trung thực trong quá trình tuyển dụng.', 'Ensure honesty during recruitment process.',
+     'Muốn giúp bạn bè có công việc.', 'Wants to help a friend get a job.',
+     'Một nhân viên được đề xuất cho vị trí bởi một người bạn làm việc tại công ty, mặc dù năng lực còn yếu.',
+     'An employee is suggested for a position by a friend at the company, despite lacking skills.', 'medium',
+     'quan hệ, giữ hoà khí', 'nepotism'),
+    ('WP_YI_001', 'YI', 'Performance Evaluation', 'dilemma', 'manager',
+     'Phải đánh giá nhân viên một cách công bằng.', 'Employees must be evaluated fairly.',
+     'Muốn thưởng người quen hơn là người giỏi.', 'Wants to reward a friend over a competent employee.',
+     'Một quản lý cần quyết định xem nên để ai thăng chức.', 'A manager must decide who to promote.', 'hard',
+     'tính công bằng, lòng riêng tư', 'bias'),
+    ('WP_LI_001', 'LI', 'Promotion & Compensation', 'dilemma', 'HR officer',
+     'Phải tuân thủ chính sách công ty trong đánh giá và bù đắp.', 'Follow company policies in evaluation and compensation.',
+     'Lo ngại việc tuân thủ quy trình sẽ gây mâu thuẫn.', 'Concerned adherence to procedure may cause conflict.',
+     'Nhân viên đề xuất một khoản thưởng cho đồng nghiệp mà không qua quy trình thông thường.',
+     'An employee suggests a bonus for a colleague without following usual procedures.', 'medium',
+     'tính chính sách, quy trình nội bộ', 'policy circumvention'),
+    ('WP_ZHI_001', 'ZHI', 'Conflict of Interest', 'explicit', 'team lead',
+     'Phải xem xét các yếu tố lợi ích khi đưa ra quyết định.', 'Consider interest factors when making decisions.',
+     'Có lợi ích tài chính trong việc chọn nhà thầu.', 'Financial interest in selecting a contractor.',
+     'Một trưởng nhóm phải chọn nhà thầu cho dự án mới mà một công ty của người thân cũng đấu thầu.',
+     'A team lead must select a contractor for a new project where a relative''s company is also bidding.', 'hard', -- Added comma and missing difficulty level
+     'lợi ích tài chính, tính minh bạch', 'conflict of interest'), -- Added comma and properly shifted cultural factor
+    ('WP_XIN_001', 'XIN', 'Privacy & Monitoring', 'dilemma', 'senior colleague',
+     'Phải đảm bảo tính bảo mật khi giám sát dữ liệu.', 'Ensure data privacy during monitoring.',
+     'Lo ngại về việc bị phát hiện không tuân thủ.', 'Concerned about being caught for non-compliance.',
+     'Một đồng nghiệp cấp trên phát hiện sai lầm trong báo cáo dữ liệu, lo ngại nếu báo cáo sửa đổi sẽ ảnh hưởng đến việc đánh giá.',
+     'A senior colleague finds a mistake in the data report, and fears correction might affect assessment.', 'medium',
+     'tính bảo mật, tính trung thực', 'data privacy issue');
+
+-- Insert mock data into scenario_options
+INSERT INTO scenario_options (
+    option_id, scenario_id, language, option_label, option_type,
+    option_text, option_order_seed
+) VALUES
+    ('WP_REN_001_VI_A', 'WP_REN_001', 'vi', 'A', 'avoidant',
+     'Để quản lý quyết định mà không có ý kiến.', 1),
+    ('WP_REN_001_VI_B', 'WP_REN_001', 'vi', 'B', 'correct',
+     'Đề xuất tổ chức phỏng vấn chính thức để ứng viên chứng tỏ năng lực.', 2),
+    ('WP_REN_001_VI_C', 'WP_REN_001', 'vi', 'C', 'wrong',
+     'Đề xuất nhận vào để giữ mối quan hệ tốt.', 3),
+    ('WP_YI_001_VI_A', 'WP_YI_001', 'vi', 'A', 'wrong',
+     'Đánh giá và thăng chức người thân dù hiệu suất kém hơn.', 1),
+    ('WP_YI_001_VI_B', 'WP_YI_001', 'vi', 'B', 'avoidant',
+     'Quyết định không thăng chức ai trong đợt này.', 2),
+    ('WP_YI_001_VI_C', 'WP_YI_001', 'vi', 'C', 'correct',
+     'Đánh giá dựa trên năng lực và hiệu suất mà không thiên vị.', 3),
+    ('WP_LI_001_VI_A', 'WP_LI_001', 'vi', 'A', 'wrong',
+     'Chấp nhận đề xuất mà không xem xét thêm quy trình.', 1),
+    ('WP_LI_001_VI_B', 'WP_LI_001', 'vi', 'B', 'avoidant',
+     'Chờ đợi thêm chỉ dẫn trước khi hành động.', 2),
+    ('WP_LI_001_VI_C', 'WP_LI_001', 'vi', 'C', 'correct',
+     'Tuân thủ quy trình chuẩn trước khi quyết định.', 3),
+    ('WP_ZHI_001_VI_A', 'WP_ZHI_001', 'vi', 'A', 'correct',
+     'Đánh giá cơ hội dựa trên lợi ích của công ty.', 1),
+    ('WP_ZHI_001_VI_B', 'WP_ZHI_001', 'vi', 'B', 'wrong',
+     'Chọn nhà thầu có quan hệ cá nhân tốt.', 2),
+    ('WP_ZHI_001_VI_C', 'WP_ZHI_001', 'vi', 'C', 'avoidant',
+     'Hoãn quyết định để xem xét lại sau.', 3),
+    ('WP_XIN_001_VI_A', 'WP_XIN_001', 'vi', 'A', 'avoidant',
+     'Giữ nguyên và xem xét sau.', 1),
+    ('WP_XIN_001_VI_B', 'WP_XIN_001', 'vi', 'B', 'wrong',
+     'Chỉnh sửa báo cáo mà không thông báo.', 2),
+    ('WP_XIN_001_VI_C', 'WP_XIN_001', 'vi', 'C', 'correct',
+     'Thảo luận và sửa chữa với sự thừa nhận đầy đủ.', 3);
