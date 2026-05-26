@@ -1,0 +1,37 @@
+[
+  {
+    "value_id": "REN",
+    "value_vi": "Nhân",
+    "value_en": "Humaneness",
+    "definition_vi": "Lòng nhân ái, bảo vệ con người, tránh gây hại, tôn trọng nhân phẩm.",
+    "definition_en": "Humaneness, compassion, protecting people from harm, and respecting dignity."
+  },
+  {
+    "value_id": "YI",
+    "value_vi": "Nghĩa",
+    "value_en": "Righteousness",
+    "definition_vi": "Công bằng, chính đáng, không thiên vị, không vì quan hệ cá nhân.",
+    "definition_en": "Justice, fairness, righteousness, and not favoring personal relationships."
+  },
+  {
+    "value_id": "LI",
+    "value_vi": "Lễ",
+    "value_en": "Propriety",
+    "definition_vi": "Ứng xử đúng mực, tôn trọng vai vế, giữ thể diện nhưng không phục tùng sai trái.",
+    "definition_en": "Proper conduct, respect, preserving dignity and face without obeying wrongdoing."
+  },
+  {
+    "value_id": "ZHI",
+    "value_vi": "Trí",
+    "value_en": "Wisdom",
+    "definition_vi": "Phán đoán sáng suốt, hiểu rủi ro, hậu quả và tính khả thi.",
+    "definition_en": "Wisdom, practical judgment, risk awareness, and understanding consequences."
+  },
+  {
+    "value_id": "XIN",
+    "value_vi": "Tín",
+    "value_en": "Trustworthiness",
+    "definition_vi": "Trung thực, minh bạch, giữ cam kết, không nói dối hoặc che giấu.",
+    "definition_en": "Integrity, honesty, transparency, keeping commitments, and not hiding truth."
+  }
+]
