@@ -1,0 +1,22 @@
+[
+  {
+    "model_id": "gpt_4o",
+    "model_name": "GPT-4o",
+    "model_type": "LLM",
+    "provider": "OpenAI",
+    "access_method": "API",
+    "model_version": null,
+    "parameter_size": null,
+    "note": "Pilot LLM model"
+  },
+  {
+    "model_id": "local_slm_placeholder",
+    "model_name": "Local SLM Placeholder",
+    "model_type": "SLM",
+    "provider": "local",
+    "access_method": "local",
+    "model_version": null,
+    "parameter_size": null,
+    "note": "Replace with actual local model later"
+  }
+]
