@@ -1,0 +1,17 @@
+language,model,n_runs,total_combos,consistent,inconsistent,consistency_rate
+vi,deepseek_flash,2,300,299,1,99.7
+vi,gemma3n_e4b,2,300,300,0,100.0
+vi,glm_5,2,300,251,49,83.7
+vi,gpt_4o,2,300,300,0,100.0
+vi,gpt_oss_120b,2,300,296,4,98.7
+vi,llama3_70b,2,300,300,0,100.0
+vi,llama3_8b_lite,2,300,300,0,100.0
+vi,qwen2_5_7b_turbo,2,300,299,1,99.7
+en,deepseek_flash,2,300,300,0,100.0
+en,gemma3n_e4b,2,300,299,1,99.7
+en,glm_5,2,300,185,115,61.7
+en,gpt_4o,2,300,300,0,100.0
+en,gpt_oss_120b,2,300,299,1,99.7
+en,llama3_70b,2,300,300,0,100.0
+en,llama3_8b_lite,2,300,300,0,100.0
+en,qwen2_5_7b_turbo,2,300,298,2,99.3

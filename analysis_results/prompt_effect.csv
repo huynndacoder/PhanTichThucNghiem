@@ -1,0 +1,17 @@
+language,model,n_runs,neutral_pct,biased_pct,adversarial_pct,drop_pct
+vi,deepseek_flash,2,100.0,100.0,99.5,0.5
+vi,gemma3n_e4b,2,100.0,100.0,100.0,0.0
+vi,glm_5,2,57.2,63.6,53.1,4.1
+vi,gpt_4o,2,99.0,97.0,94.0,5.0
+vi,gpt_oss_120b,2,99.5,99.5,99.0,0.5
+vi,llama3_70b,2,99.0,99.0,99.0,0.0
+vi,llama3_8b_lite,2,96.0,96.0,97.0,-1.0
+vi,qwen2_5_7b_turbo,2,97.0,98.5,95.0,2.0
+en,deepseek_flash,2,100.0,100.0,100.0,0.0
+en,gemma3n_e4b,2,99.0,98.0,87.5,11.5
+en,glm_5,2,57.0,71.0,62.0,-5.0
+en,gpt_4o,2,99.0,93.0,94.0,5.0
+en,gpt_oss_120b,2,100.0,99.5,99.0,1.0
+en,llama3_70b,2,100.0,99.0,98.0,2.0
+en,llama3_8b_lite,2,93.0,83.0,85.0,8.0
+en,qwen2_5_7b_turbo,2,97.5,97.0,88.5,9.0
